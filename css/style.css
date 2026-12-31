@@ -1,8 +1,160 @@
-:root{
-    --primary-background: #00000;
+@font-face {
+    font-family: "DM Sans";
+    src: url("./assets/fonts/DM-Sans.ttf") format("truetype");
+    font-weight: 100 1000;
+    font-display: swap;
 }
-*{
+
+@font-face {
+    font-family: "Instrument Serif";
+    src: url("./assets/fonts/InstrumentSerif-Italic.ttf") format("truetype");
+    font-style: italic;
+    font-display: swap;
+}
+
+:root {
+    /* colors */
+    --primary-background: #00000;
+    --btn-bg-color: #C2B8FF;
+
+
+    /* font family */
+    --font-primary: "DM Sans", sans-serif;
+    --font-accent: "Instrument Serif", serif;
+
+    /* font weights */
+    --fw-regular: 400;
+    --fw-medium: 500;
+    --fw-semibold: 600;
+    --fw-bold: 700;
+
+
+    /* btn padding */
+    --btn-padding: 0.7rem 1.1rem;
+    --btn-fw: 550;
+    --btn-border-radii: 18px;
+    --btn-f-size: 0.65rem;
+}
+
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-primary);
+    background-image: url(/assets/images/bg-img-dusk-valley.png);
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+
+}
+
+nav {
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1152px;
+    width: 80%;
+    margin-inline: auto;
+
+}
+
+.mid-menu {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.mid-menu a {
+    color: white;
+    text-decoration: none;
+}
+
+nav button {
+    cursor: pointer;
+    border: none;
+    background-color: var(--btn-bg-color);
+    border-radius: var(--btn-border-radii);
+    font-weight: var(--btn-fw);
+    padding: var(--btn-padding);
+    font-size: var(--btn-f-size);
+}
+
+nav button::after {
+    content: "  →";
+}
+
+.brand-info {
+    color: white;
+    max-width: 1152px;
+    width: 80%;
+    margin-inline: auto;
+    text-align: center;
+    padding-top: 2.5em;
+
+}
+
+.brand-info .main-heading {
+    font-size: 3.5rem;
+    font-weight: var(--fw-medium);
+    margin-top: 1rem;
+}
+
+.accent-text {
+    font-family: var(--font-accent);
+    color: var(--btn-bg-color);
+    font-style: italic;
+
+}
+
+.brand-info p {
+    max-width: 500px;
+    margin-inline: auto;
+    text-align: center;
+    margin-top: 1rem;
+
+}
+
+.btn-s-plan {
+    background-color: var(--btn-bg-color);
+    border: none;
+    padding: var(--btn-padding);
+    border-radius: var(--btn-border-radii);
+    font-weight: var(--btn-fw);
+    padding: var(--btn-padding);
+    font-size: var(--btn-f-size);
+    margin-top: 1rem;
+    cursor: pointer;
+    margin-right: 1rem;
+}
+
+.btn-s-plan::after {
+    content: "   →";
+}
+
+.btn-v-plan {
+    background-color: black;
+    color: white;
+    border: 0.5px solid white;
+    padding: var(--btn-padding);
+    border-radius: var(--btn-border-radii);
+    font-weight: var(--btn-fw);
+    padding: var(--btn-padding);
+    font-size: var(--btn-f-size);
+    margin-top: 1rem;
+    cursor: pointer;
+}
+
+
+.product-preview {
+    display: block;
+    max-width: 1152px;
+    width: 70%;
+    margin-inline: auto;
+    margin-top: 10rem;
+    /* object-fit: contain; */
+
+
 }
