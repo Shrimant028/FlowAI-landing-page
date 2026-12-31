@@ -1,6 +1,6 @@
 @font-face {
     font-family: "DM Sans";
-    src: url("./assets/fonts/DM-Sans.ttf") format("truetype");
+    src: url("../assets/fonts/DM-Sans.ttf");
     font-weight: 100 1000;
     font-display: swap;
 }
@@ -16,6 +16,7 @@
     /* colors */
     --primary-background: #00000;
     --btn-bg-color: #C2B8FF;
+    --features-section-bg: #F8F8FD;
 
 
     /* font family */
@@ -162,7 +163,15 @@ nav button::after {
     width: 70%;
     margin-inline: auto;
     margin-top: 10rem;
-    /* object-fit: contain; */
 
 
+}
+
+
+.product-features-container{
+    background-color: var(--features-section-bg);
+    height: 200px;
+    max-width: 1152px;
+    width: 80%;
+    margin-inline: auto;
 }
