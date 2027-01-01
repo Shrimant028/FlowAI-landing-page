@@ -165,10 +165,6 @@ nav button::after {
 .product-features-container{
     padding-top: 6rem;
     background-color: var(--features-section-bg);
-    height: 200px;
-    max-width: 1152px;
-    width: 80%;
-    margin-inline: auto;
     display: flex; 
     flex-direction: column;
     gap: 1.8rem;
@@ -186,7 +182,6 @@ nav button::after {
     text-align: center;
 }
 .product-features{
-    background-color: var(--features-section-bg);
     display: grid;
     grid-template-columns: repeat(3,1fr);
     gap: 1rem;
@@ -194,6 +189,8 @@ nav button::after {
     "container-1 container-2 container-3"
     "container-4 container-5 container-6"
     ;
+    width: 80%;
+    margin-inline: auto;
 }
 .features-card{
     border: 2px solid black;
