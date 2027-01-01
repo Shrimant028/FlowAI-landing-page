@@ -52,12 +52,6 @@ body {
      background-size: cover;
     background-position: center top;
     background-repeat: no-repeat; 
-    
-    /* background-size: 100% auto;
-    background-position: center top;
-    background-repeat: no-repeat;
-    background-color: #090B21; */
-
 }
 
 nav {
@@ -169,9 +163,97 @@ nav button::after {
 
 
 .product-features-container{
+    padding-top: 6rem;
     background-color: var(--features-section-bg);
     height: 200px;
     max-width: 1152px;
     width: 80%;
     margin-inline: auto;
+    display: flex; 
+    flex-direction: column;
+    gap: 1.8rem;
+
+}
+.text-features{
+    color: #5842CD;
+    text-align: center;
+    font-weight: var(--fw-semibold);
+}
+
+.features-heading-main{
+    font-size: 2.8rem;
+    font-weight: var(--fw-semibold);
+    text-align: center;
+}
+.product-features{
+    background-color: var(--features-section-bg);
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 1rem;
+    grid-template-areas: 
+    "container-1 container-2 container-3"
+    "container-4 container-5 container-6"
+    ;
+}
+.features-card{
+    border: 2px solid black;
+    background-color: white;
+    padding: 1.5em;
+    border-radius: 20px;
+}
+
+.features-card-1{
+    grid-area: container-1;
+    display: flex;
+    flex-direction: column;
+    gap : 0.5em;
+}
+.features-card-2{
+    grid-area: container-2;
+    display: flex;
+    flex-direction: column;
+    gap : 0.5em;
+}
+.features-card-3{
+    grid-area: container-3;
+    display: flex;
+    flex-direction: column;
+    gap : 0.5em;
+
+}
+.features-card-4{
+    grid-area: container-4;
+    display: flex;
+    flex-direction: column;
+    gap : 0.5em;
+
+}
+.features-card-5{
+    grid-area: container-5;
+    display: flex;
+    flex-direction: column;
+    gap : 0.5em;
+
+}
+.features-card-6{
+    grid-area: container-6;
+    display: flex;
+    flex-direction: column;
+    gap : 0.5em;
+
+}
+
+.features-card img{
+    height: 2rem;
+    width: 2rem;
+    border-radius: 10px;
+    padding: 0.3rem;
+    background-color: green;
+}
+.features-heading{
+    font-size: 1.5rem;
+    font-weight: var(--fw-semibold);
+}
+.features-description{
+    color: gray;
 }
