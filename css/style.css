@@ -197,56 +197,66 @@ nav button::after {
     background-color: white;
     padding: 1.5em;
     border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap : 0.5em;
 }
 
 .features-card-1{
     grid-area: container-1;
-    display: flex;
-    flex-direction: column;
-    gap : 0.5em;
+   
 }
 .features-card-2{
     grid-area: container-2;
-    display: flex;
-    flex-direction: column;
-    gap : 0.5em;
+    
 }
 .features-card-3{
     grid-area: container-3;
-    display: flex;
-    flex-direction: column;
-    gap : 0.5em;
+    
 
 }
 .features-card-4{
     grid-area: container-4;
-    display: flex;
-    flex-direction: column;
-    gap : 0.5em;
+    
 
 }
 .features-card-5{
     grid-area: container-5;
-    display: flex;
-    flex-direction: column;
-    gap : 0.5em;
+    
 
 }
 .features-card-6{
     grid-area: container-6;
-    display: flex;
-    flex-direction: column;
-    gap : 0.5em;
+    
 
 }
 
 .features-card img{
-    height: 2rem;
-    width: 2rem;
+    height: 2.5rem;
+    width: 2.5rem;
     border-radius: 10px;
-    padding: 0.3rem;
-    background-color: green;
+    padding: 0.5rem;
 }
+.features-1-img{
+    background-color: #EEEBFF;
+}
+.features-2-img{
+    background-color: #E0EDFF;
+}
+.features-3-img{
+    background-color: #FFE6D9;
+}
+.features-4-img{
+    background-color: #DAF3E9;
+}
+.features-5-img{
+    background-color: #FFF1D5;
+}
+.features-6-img{
+   background-color: #EEEBFF;
+}
+
 .features-heading{
     font-size: 1.5rem;
     font-weight: var(--fw-semibold);
