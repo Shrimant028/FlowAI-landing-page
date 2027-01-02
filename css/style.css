@@ -7,14 +7,14 @@
 
 @font-face {
     font-family: "Instrument Serif";
-    src: url("./assets/fonts/InstrumentSerif-Italic.ttf") format("truetype");
+    src: url("../assets/fonts/InstrumentSerif-Italic.ttf") format("truetype");
     font-style: italic;
     font-display: swap;
 }
 
 :root {
     /* colors */
-    --primary-background: #00000;
+    --primary-background: #000000;
     --btn-bg-color: #C2B8FF;
     --features-section-bg: #F8F8FD;
 
@@ -140,7 +140,7 @@ nav button::after {
 .btn-v-plan {
     background-color: black;
     color: white;
-    border: 0.5px solid white;
+    border: 0.5px solid #E1E1EC;
     padding: var(--btn-padding);
     border-radius: var(--btn-border-radii);
     font-weight: var(--btn-fw);
@@ -163,7 +163,7 @@ nav button::after {
 
 
 .product-features-container{
-    padding-top: 6rem;
+    padding-block: 6rem;
     background-color: var(--features-section-bg);
     display: flex; 
     flex-direction: column;
@@ -177,7 +177,7 @@ nav button::after {
 }
 
 .features-heading-main{
-    font-size: 2.8rem;
+    /* font-size: 2.8rem; */
     font-weight: var(--fw-semibold);
     text-align: center;
 }
@@ -189,6 +189,7 @@ nav button::after {
     "container-1 container-2 container-3"
     "container-4 container-5 container-6"
     ;
+    max-width: 1152px;
     width: 80%;
     margin-inline: auto;
 }
@@ -258,7 +259,7 @@ nav button::after {
 }
 
 .features-heading{
-    font-size: 1.5rem;
+    /* font-size: 1.5rem; */
     font-weight: var(--fw-semibold);
 }
 .features-description{
