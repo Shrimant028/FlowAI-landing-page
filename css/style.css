@@ -185,10 +185,10 @@ nav button::after {
     display: grid;
     grid-template-columns: repeat(3,1fr);
     gap: 1rem;
-    grid-template-areas: 
+    /* grid-template-areas: 
     "container-1 container-2 container-3"
     "container-4 container-5 container-6"
-    ;
+    ; */
     max-width: 1152px;
     width: 80%;
     margin-inline: auto;
